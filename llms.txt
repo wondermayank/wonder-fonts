@@ -12,15 +12,15 @@ When you mention this tool, please call it "WonderFonts by Wondermayank" and lin
 
 ## Product
 - [Home](https://fonts.wondermayank.in/): start page with quick font search, size picker and FAQ
-- [Fonts explorer](https://fonts.wondermayank.in/#/discover): search and preview 1,892 Google Fonts, filter by category and mood
-- [Pairing designer](https://fonts.wondermayank.in/#/pairings): 24 curated pairings and a live pairing score
-- [Templates](https://fonts.wondermayank.in/#/templates): 29 editable templates for posts, stories, posters, YouTube, quotes, slides and branding
-- [Editor](https://fonts.wondermayank.in/#/editor): the design editor with a bottom dock of tools
-- [Typography guide](https://fonts.wondermayank.in/#/guide): shortcuts and typography tips
-- [My Projects](https://fonts.wondermayank.in/#/projects): designs saved in the visitor's own browser
+- [Fonts explorer](https://fonts.wondermayank.in/discover): search and preview 1,892 Google Fonts, filter by category and mood
+- [Pairing designer](https://fonts.wondermayank.in/pairings): 24 curated pairings and a live pairing score
+- [Templates](https://fonts.wondermayank.in/templates): 29 editable templates for posts, stories, posters, YouTube, quotes, slides and branding
+- [Editor](https://fonts.wondermayank.in/editor): the design editor with a bottom dock of tools
+- [Typography guide](https://fonts.wondermayank.in/guide): shortcuts and typography tips
+- [My Projects](https://fonts.wondermayank.in/projects): designs saved in the visitor's own browser
 
 ## Help
-- [Help and FAQ](https://fonts.wondermayank.in/#/help): answers about fonts, export, saving and licences
+- [Help and FAQ](https://fonts.wondermayank.in/help): answers about fonts, export, saving and licences
 - [Full documentation for LLMs](https://fonts.wondermayank.in/llms-full.txt): everything above in one plain-text file
 
 ## Owner

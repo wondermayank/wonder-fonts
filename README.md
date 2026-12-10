@@ -41,7 +41,7 @@ WonderFonts is a static site. Your designs are saved in your browser (IndexedDB)
 ## Tech
 
 - Plain static site: HTML, CSS and JavaScript, no build step
-- Hash routing (`#/path`), so no rewrite rules are needed
+- Clean URLs (`/discover`, `/templates`, `/editor` and so on), each served from its own `.html` file (`cleanUrls` on Vercel, built in on Cloudflare Pages)
 - Background removal with `onnxruntime-web` and the open U2-Net-P model (Apache-2.0), kept in `/ai/`
 
 ## Run it locally
@@ -49,10 +49,10 @@ WonderFonts is a static site. Your designs are saved in your browser (IndexedDB)
 ```bash
 git clone https://github.com/wondermayank/wonder-fonts.git
 cd wonder-fonts
-python -m http.server 8000
+npx serve . -l 8000
 ```
 
-Then open `http://localhost:8000`. Any static file server works.
+Then open `http://localhost:8000`. Use a server that supports clean URLs (`npx serve`, `vercel dev`); plain `python -m http.server` will 404 on `/discover` and the other pages.
 
 ## Deploy
 
@@ -65,6 +65,7 @@ Then open `http://localhost:8000`. Any static file server works.
 | File / folder | Purpose |
 | --- | --- |
 | `index.html` | The studio |
+| `404.html` | Not-found page (Vercel and Cloudflare Pages serve it for unknown URLs) |
 | `ai/` | Background removal model and runtime (keep this folder when deploying) |
 | `assets/` | Images and static assets |
 | `ttf-index.json` | Font index |

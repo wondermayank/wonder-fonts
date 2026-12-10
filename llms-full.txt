@@ -240,7 +240,7 @@ Designs, uploads, saved fonts and pairings stay in the visitor's browser (Indexe
 
 ## Technical notes for crawlers and agents
 
-- The app is a single-page application that uses hash routes such as /#/discover and /#/templates. The home page at / is the indexable entry point.
+- Every page has its own clean URL, such as /discover and /templates, each served from its own HTML file. The home page at / is the main entry point.
 - Sitemap: https://fonts.wondermayank.in/sitemap.xml . Short summary: https://fonts.wondermayank.in/llms.txt
 - Crawlers may fetch /robots.txt, /sitemap.xml, /llms.txt and /llms-full.txt. The /ai/ folder only holds on-device model files and is not useful content.
 
