@@ -330,3 +330,44 @@ input[type=range]::-moz-range-thumb{background:var(--primary);box-shadow:0 2px 6
 @media(max-width:860px){.nav-icons{display:none}}
 .nav-request.is-active{color:var(--primary)}
 .theme-btn svg{display:block}
+
+/* === WONDERFONTS LAYOUT & UI FIXES === */
+html, body { overflow-x: clip; max-width: 100%; }
+.app, .home, .page { max-width: 100%; overflow-x: clip; }
+.hero { max-width: 1280px; width: 100%; }
+.hero-copy, .hero-art, .page > *, .home-sections > *, .pair-grid > *, .steps > *, .principles > *, .shortcuts > * { min-width: 0; }
+.hero:before { inset: -60px 0 auto; }
+.home .hscroll { margin: 0; padding: 8px 2px 30px; }
+
+/* Single-row header navigation */
+.nav .wrap { max-width: 1440px; gap: 14px; padding: 0 24px; }
+.nav-row { display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; min-width: 0; padding: 4px 2px; }
+.nav-row::-webkit-scrollbar { display: none; }
+.nav-link { display: inline-flex; align-items: center; height: 36px; padding: 0 11px; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: var(--muted); white-space: nowrap; transition: color .15s, background .15s; }
+.nav-link:hover { color: var(--ink); background: var(--hairline); }
+.nav-link.is-active { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }
+@media (max-width: 1120px) { .nav-row { display: none; } .ham-btn { display: inline-flex; } }
+.mobile-menu.open { display: flex; }
+
+/* Center FAQ and Help */
+.home-faq .block-head { flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+.home-faq .faq-list { margin-inline: auto; width: 100%; max-width: 860px; }
+.page.help .page-head { text-align: center; margin-inline: auto; display: flex; flex-direction: column; align-items: center; }
+.page.help .lead { margin-inline: auto; }
+.help-search { width: 100%; max-width: 560px; margin-inline: auto; }
+.help-topics { justify-content: center; max-width: 860px; margin-inline: auto; }
+.page.help .faq-list { margin-inline: auto; width: 100%; max-width: 860px; }
+
+/* Fix Guide UI (.step cards, .principles, .shortcuts) */
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; display: flex; flex-direction: column; gap: 10px; color: inherit; overflow: hidden; transition: border-color .2s, transform .2s; }
+.step:hover { border-color: var(--hairline-strong); transform: translateY(-2px); }
+.step-num { position: absolute; right: 16px; top: 12px; font: 700 40px/1 var(--ui); letter-spacing: -.04em; color: var(--primary); opacity: .16; pointer-events: none; -webkit-text-stroke: 0; }
+.step h3 { margin: 4px 0 0; font-size: 16.5px; }
+.step p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+.principles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.shortcuts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.shortcut-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.shortcut-group li { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13.5px; color: var(--text-2); }
+@media (max-width: 1024px) { .steps, .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .steps, .principles { grid-template-columns: minmax(0, 1fr); } .hero { grid-template-columns: minmax(0, 1fr); padding: 40px 16px 36px; gap: 28px; } .page { padding: 28px 16px 60px; } }
